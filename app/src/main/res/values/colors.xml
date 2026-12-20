@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#1976D2</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_light">#42A5F5</color>
+    <color name="primary_variant">#0D47A1</color>
+
+    <!-- Secondary Colors -->
+    <color name="secondary">#FF6D00</color>
+    <color name="secondary_dark">#E65100</color>
+    <color name="secondary_light">#FF9800</color>
+    <color name="secondary_variant">#BF360C</color>
+
+    <!-- Accent Colors -->
+    <color name="accent">#4CAF50</color>
+    <color name="accent_dark">#388E3C</color>
+    <color name="accent_light">#81C784</color>
+
+    <!-- Background Colors -->
+    <color name="background_primary">#FAFAFA</color>
+    <color name="background_secondary">#FFFFFF</color>
+    <color name="background_card">#FFFFFF</color>
+    <color name="background_surface">#F5F5F5</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_secondary">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+
+    <!-- Player Colors -->
+    <color name="player1_primary">#1976D2</color>
+    <color name="player1_secondary">#42A5F5</color>
+    <color name="player1_accent">#E3F2FD</color>
+
+    <color name="player2_primary">#FF6D00</color>
+    <color name="player2_secondary">#FF9800</color>
+    <color name="player2_accent">#FFF3E0</color>
+
+    <!-- Timer Color -->
+    <color name="timer_color">#FF6D00</color>
+    <color name="timer_background">#FFF3E0</color>
+
+    <!-- Game Stats -->
+    <color name="stats_background">#E8F5E8</color>
+    <color name="stats_text">#2E7D32</color>
+</resources>

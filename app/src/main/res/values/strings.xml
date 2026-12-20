@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Свободная пирамида</string>
+    <string name="player_andrey">Андрей</string>
+    <string name="player_oleg">Олег</string>
+    <string name="game_number">Партия: №%d</string>
+    <string name="game_number_label">Партия</string>
+    <string name="game_number_default">1</string>
+    <string name="game_timer_default">00:00</string>
+    <string name="score_format">%d</string>
+    <string name="wins_format" formatted="false">%d : %d</string>
+    <string name="current_player_turn">Начальный удар: %s</string>
+    <string name="player_turn">Начальный удар</string>
+    <string name="game_won_by">Партию выиграл %s!</string>
+    <string name="new_game">Новая партия</string>
+    <string name="add_ball">+</string>
+    <string name="remove_ball">-</string>
+    <string name="reset_game">Сбросить игру</string>
+    <string name="game_time" formatted="false">Время партии: %02d:%02d</string>
+    <string name="game_timer_label">Время партии</string>
+    <string name="game_stats">Счет по партиям</string>
+    <string name="switch_to_alternative_layout">Переключить на компактный интерфейс</string>
+    <string name="switch_to_default_layout">Переключить на обычный интерфейс</string>
+    <string name="layout_switched_message">Интерфейс изменен. Перезапустите приложение для применения изменений.</string>
+
+    <!-- О приложении -->
+    <string name="menu_about">О приложении</string>
+    <string name="about_title">Свободная пирамида</string>
+    <string name="about_version">Версия %s</string>
+    <string name="about_rules_title">Правила</string>
+    <string name="about_rules">• Два игрока по очереди забивают шары.\n\n• Нажимайте «+», когда игрок забил шар, «−» — чтобы исправить счёт.\n\n• Партию выигрывает тот, кто первым наберёт 8 забитых шаров.\n\n• Начальный удар чередуется между партиями.\n\n• Приложение ведёт счёт побед и историю последних партий.</string>
+
+    <!-- Расширенная статистика -->
+    <string name="stats_extended_title">Расширенная статистика</string>
+    <string name="stats_avg_duration">Средняя длительность партии: %s</string>
+    <string name="stats_shortest_game">Самая быстрая партия: %1$s (партия №%2$d)</string>
+    <string name="stats_longest_game">Самая долгая партия: %1$s (партия №%2$d)</string>
+    <string name="stats_win_streak">Серия побед %1$s: %2$d</string>
+
+    <!-- Графики -->
+    <string name="menu_charts">Графики</string>
+    <string name="charts_title">Графики побед</string>
+    <string name="chart_by_game_title">Победитель по партиям</string>
+    <string name="chart_by_game_hint">Синий — %1$s, оранжевый — %2$s</string>
+    <string name="chart_by_day_title">Победы по дням</string>
+    <string name="charts_empty">Нет данных для графика. Сыграйте несколько партий.</string>
+</resources>
+
