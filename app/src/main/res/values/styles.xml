@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Top info card -->
+    <style name="InfoSectionLabel">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+
+    <!-- Buttons -->
+    <style name="ButtonAdd" parent="Widget.AppCompat.Button">
+        <item name="android:background">@drawable/button_add_bg</item>
+        <item name="android:textColor">@color/text_on_primary</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:minHeight">56dp</item>
+    </style>
+
+    <style name="ButtonRemove" parent="Widget.AppCompat.Button">
+        <item name="android:background">@drawable/button_remove_bg</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:minHeight">56dp</item>
+    </style>
+</resources>

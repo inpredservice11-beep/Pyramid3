@@ -1,0 +1,34 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local configuration
+local.properties
+
+# IDE
+.idea/
+*.iml
+.cursor/
+
+# Kotlin
+.kotlin/
+
+# Logs
+*.log
+logs.txt
+fresh_logs.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Android/SDK local tools
+platform-tools/
+
+# Captures / generated
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab

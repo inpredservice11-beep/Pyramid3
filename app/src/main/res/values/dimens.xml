@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Phone (default) dimensions for the main screen -->
+
+    <!-- Top info bar -->
+    <dimen name="info_bar_margin_top">8dp</dimen>
+    <dimen name="info_bar_margin_horizontal">12dp</dimen>
+    <dimen name="info_bar_padding">10dp</dimen>
+    <dimen name="info_number_text_size">30sp</dimen>
+    <dimen name="info_wins_text_size">28sp</dimen>
+    <dimen name="info_timer_text_size">30sp</dimen>
+    <dimen name="info_label_text_size">11sp</dimen>
+
+    <!-- Player cards -->
+    <dimen name="player_margin_top">10dp</dimen>
+    <dimen name="player_margin_horizontal">12dp</dimen>
+    <dimen name="player_margin_gap">6dp</dimen>
+    <dimen name="player_padding">12dp</dimen>
+    <dimen name="player_name_text_size">20sp</dimen>
+    <dimen name="player_turn_text_size">12sp</dimen>
+    <dimen name="player_score_text_size">44sp</dimen>
+    <dimen name="player_score_margin_top">8dp</dimen>
+
+    <!-- Balls -->
+    <dimen name="balls_margin_top">8dp</dimen>
+    <dimen name="ball_size">26dp</dimen>
+    <dimen name="ball_margin">3dp</dimen>
+    <dimen name="balls_row_gap">4dp</dimen>
+
+    <!-- Buttons -->
+    <dimen name="buttons_margin_top">10dp</dimen>
+    <dimen name="button_text_size">24sp</dimen>
+    <dimen name="button_min_height">48dp</dimen>
+</resources>

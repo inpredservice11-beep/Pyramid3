@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tablet (sw600dp+) dimensions for the main screen -->
+
+    <!-- Top info bar -->
+    <dimen name="info_bar_margin_top">12dp</dimen>
+    <dimen name="info_bar_margin_horizontal">16dp</dimen>
+    <dimen name="info_bar_padding">16dp</dimen>
+    <dimen name="info_number_text_size">40sp</dimen>
+    <dimen name="info_wins_text_size">36sp</dimen>
+    <dimen name="info_timer_text_size">40sp</dimen>
+    <dimen name="info_label_text_size">12sp</dimen>
+
+    <!-- Player cards -->
+    <dimen name="player_margin_top">16dp</dimen>
+    <dimen name="player_margin_horizontal">16dp</dimen>
+    <dimen name="player_margin_gap">8dp</dimen>
+    <dimen name="player_padding">20dp</dimen>
+    <dimen name="player_name_text_size">22sp</dimen>
+    <dimen name="player_turn_text_size">14sp</dimen>
+    <dimen name="player_score_text_size">56sp</dimen>
+    <dimen name="player_score_margin_top">8dp</dimen>
+
+    <!-- Balls -->
+    <dimen name="balls_margin_top">12dp</dimen>
+    <dimen name="ball_size">40dp</dimen>
+    <dimen name="ball_margin">4dp</dimen>
+    <dimen name="balls_row_gap">4dp</dimen>
+
+    <!-- Buttons -->
+    <dimen name="buttons_margin_top">12dp</dimen>
+    <dimen name="button_text_size">28sp</dimen>
+    <dimen name="button_min_height">56dp</dimen>
+</resources>

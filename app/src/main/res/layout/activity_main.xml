@@ -1,0 +1,523 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_primary"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="16dp"
+        tools:context=".MainActivity">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@drawable/toolbar_background"
+            android:elevation="4dp"
+            android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+            app:popupTheme="@style/ThemeOverlay.AppCompat.DayNight"
+            app:title="@string/app_name"
+            app:titleTextColor="@color/text_on_primary"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <LinearLayout
+            android:id="@+id/topInfoBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/info_bar_margin_horizontal"
+            android:layout_marginTop="@dimen/info_bar_margin_top"
+            android:layout_marginEnd="@dimen/info_bar_margin_horizontal"
+            android:background="@drawable/info_bar_background"
+            android:elevation="2dp"
+            android:padding="@dimen/info_bar_padding"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/toolbar">
+
+            <LinearLayout
+                android:id="@+id/gameNumberSection"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="start"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/gameNumberText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start"
+                    android:maxLines="1"
+                    android:text="@string/game_number_default"
+                    android:textColor="@color/game_number_color"
+                    android:textSize="@dimen/info_number_text_size"
+                    android:textStyle="bold"
+                    app:autoSizeMaxTextSize="@dimen/info_number_text_size"
+                    app:autoSizeMinTextSize="16sp"
+                    app:autoSizeTextType="uniform" />
+
+                <TextView
+                    android:id="@+id/gameNumberLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start"
+                    android:maxLines="2"
+                    android:text="@string/game_number_label"
+                    style="@style/InfoSectionLabel"
+                    android:textSize="@dimen/info_label_text_size"
+                    app:autoSizeMaxTextSize="@dimen/info_label_text_size"
+                    app:autoSizeMinTextSize="9sp"
+                    app:autoSizeTextType="uniform" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/gameStatsSection"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/player1Wins"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:longClickable="true"
+                    android:maxLines="1"
+                    android:text="@string/wins_format"
+                    android:textColor="@color/text_primary"
+                    android:textSize="@dimen/info_wins_text_size"
+                    android:textStyle="bold"
+                    app:autoSizeMaxTextSize="@dimen/info_wins_text_size"
+                    app:autoSizeMinTextSize="16sp"
+                    app:autoSizeTextType="uniform"
+                    tools:text="3 : 2" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:gravity="center"
+                    android:maxLines="2"
+                    android:text="@string/game_stats"
+                    style="@style/InfoSectionLabel"
+                    android:textSize="@dimen/info_label_text_size"
+                    app:autoSizeMaxTextSize="@dimen/info_label_text_size"
+                    app:autoSizeMinTextSize="9sp"
+                    app:autoSizeTextType="uniform" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/gameTimerSection"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="end"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/gameTimerText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="end"
+                    android:maxLines="1"
+                    android:text="@string/game_timer_default"
+                    android:textColor="@color/timer_color"
+                    android:textSize="@dimen/info_timer_text_size"
+                    android:textStyle="bold"
+                    app:autoSizeMaxTextSize="@dimen/info_timer_text_size"
+                    app:autoSizeMinTextSize="16sp"
+                    app:autoSizeTextType="uniform" />
+
+                <TextView
+                    android:id="@+id/gameTimerLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:gravity="end"
+                    android:maxLines="2"
+                    android:text="@string/game_timer_label"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="@dimen/info_label_text_size"
+                    app:autoSizeMaxTextSize="@dimen/info_label_text_size"
+                    app:autoSizeMinTextSize="9sp"
+                    app:autoSizeTextType="uniform" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Player 1 card (full width, stacked above Player 2 in portrait) -->
+        <LinearLayout
+            android:id="@+id/player1Section"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/player_margin_horizontal"
+            android:layout_marginTop="@dimen/player_margin_top"
+            android:layout_marginEnd="@dimen/player_margin_horizontal"
+            android:background="@drawable/player1_background"
+            android:elevation="3dp"
+            android:orientation="vertical"
+            android:padding="@dimen/player_padding"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/topInfoBar">
+
+            <TextView
+                android:id="@+id/player1Name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:maxLines="1"
+                android:text="@string/player_andrey"
+                android:textColor="@color/player1_primary"
+                android:textSize="@dimen/player_name_text_size"
+                android:textStyle="bold"
+                app:autoSizeMaxTextSize="@dimen/player_name_text_size"
+                app:autoSizeMinTextSize="14sp"
+                app:autoSizeTextType="uniform" />
+
+            <TextView
+                android:id="@+id/player1TurnIndicator"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:maxLines="1"
+                android:text="@string/player_turn"
+                android:textColor="@color/player1_primary"
+                android:textSize="@dimen/player_turn_text_size"
+                android:visibility="invisible"
+                app:autoSizeMaxTextSize="@dimen/player_turn_text_size"
+                app:autoSizeMinTextSize="9sp"
+                app:autoSizeTextType="uniform"
+                tools:text="Начальный удар"
+                tools:visibility="visible" />
+
+            <TextView
+                android:id="@+id/player1Score"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/player_score_margin_top"
+                android:gravity="center"
+                android:maxLines="1"
+                android:text="@string/score_format"
+                android:textColor="@color/player1_primary"
+                android:textSize="@dimen/player_score_text_size"
+                android:textStyle="bold"
+                app:autoSizeMaxTextSize="@dimen/player_score_text_size"
+                app:autoSizeMinTextSize="28sp"
+                app:autoSizeTextType="uniform"
+                tools:text="5" />
+
+            <LinearLayout
+                android:id="@+id/player1BallsContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/balls_margin_top"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/player1Ball1"
+                        android:layout_width="@dimen/ball_size"
+                        android:layout_height="@dimen/ball_size"
+                        android:layout_margin="@dimen/ball_margin"
+                        android:src="@drawable/ball_gray" />
+
+                    <ImageView
+                        android:id="@+id/player1Ball2"
+                        android:layout_width="@dimen/ball_size"
+                        android:layout_height="@dimen/ball_size"
+                        android:layout_margin="@dimen/ball_margin"
+                        android:src="@drawable/ball_gray" />
+
+                    <ImageView
+                        android:id="@+id/player1Ball3"
+                        android:layout_width="@dimen/ball_size"
+                        android:layout_height="@dimen/ball_size"
+                        android:layout_margin="@dimen/ball_margin"
+                        android:src="@drawable/ball_gray" />
+
+                    <ImageView
+                        android:id="@+id/player1Ball4"
+                        android:layout_width="@dimen/ball_size"
+                        android:layout_height="@dimen/ball_size"
+                        android:layout_margin="@dimen/ball_margin"
+                        android:src="@drawable/ball_gray" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/balls_row_gap"
+                    android:orientation="horizontal"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/player1Ball5"
+                        android:layout_width="@dimen/ball_size"
+                        android:layout_height="@dimen/ball_size"
+                        android:layout_margin="@dimen/ball_margin"
+                        android:src="@drawable/ball_gray" />
+
+                    <ImageView
+                        android:id="@+id/player1Ball6"
+                        android:layout_width="@dimen/ball_size"
+                        android:layout_height="@dimen/ball_size"
+                        android:layout_margin="@dimen/ball_margin"
+                        android:src="@drawable/ball_gray" />
+
+                    <ImageView
+                        android:id="@+id/player1Ball7"
+                        android:layout_width="@dimen/ball_size"
+                        android:layout_height="@dimen/ball_size"
+                        android:layout_margin="@dimen/ball_margin"
+                        android:src="@drawable/ball_gray" />
+
+                    <ImageView
+                        android:id="@+id/player1Ball8"
+                        android:layout_width="@dimen/ball_size"
+                        android:layout_height="@dimen/ball_size"
+                        android:layout_margin="@dimen/ball_margin"
+                        android:src="@drawable/ball_gray" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/buttons_margin_top"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/player1AddBall"
+                    style="@style/ButtonAdd"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="6dp"
+                    android:layout_weight="1"
+                    android:maxLines="1"
+                    android:textSize="@dimen/button_text_size"
+                    android:minHeight="@dimen/button_min_height"
+                    app:autoSizeMaxTextSize="@dimen/button_text_size"
+                    app:autoSizeMinTextSize="16sp"
+                    app:autoSizeTextType="uniform"
+                    android:text="@string/add_ball" />
+
+                <Button
+                    android:id="@+id/player1RemoveBall"
+                    style="@style/ButtonRemove"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    android:maxLines="1"
+                    android:textSize="@dimen/button_text_size"
+                    android:minHeight="@dimen/button_min_height"
+                    app:autoSizeMaxTextSize="@dimen/button_text_size"
+                    app:autoSizeMinTextSize="16sp"
+                    app:autoSizeTextType="uniform"
+                    android:text="@string/remove_ball" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Player 2 card (full width, below Player 1) -->
+        <LinearLayout
+            android:id="@+id/player2Section"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/player_margin_horizontal"
+            android:layout_marginTop="@dimen/player_margin_gap"
+            android:layout_marginEnd="@dimen/player_margin_horizontal"
+            android:background="@drawable/player2_background"
+            android:elevation="3dp"
+            android:orientation="vertical"
+            android:padding="@dimen/player_padding"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/player1Section">
+
+            <TextView
+                android:id="@+id/player2Name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:maxLines="1"
+                android:text="@string/player_oleg"
+                android:textColor="@color/player2_primary"
+                android:textSize="@dimen/player_name_text_size"
+                android:textStyle="bold"
+                app:autoSizeMaxTextSize="@dimen/player_name_text_size"
+                app:autoSizeMinTextSize="14sp"
+                app:autoSizeTextType="uniform" />
+
+            <TextView
+                android:id="@+id/player2TurnIndicator"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:maxLines="1"
+                android:text="@string/player_turn"
+                android:textColor="@color/player2_primary"
+                android:textSize="@dimen/player_turn_text_size"
+                android:visibility="invisible"
+                app:autoSizeMaxTextSize="@dimen/player_turn_text_size"
+                app:autoSizeMinTextSize="9sp"
+                app:autoSizeTextType="uniform"
+                tools:text="Начальный удар"
+                tools:visibility="visible" />
+
+            <TextView
+                android:id="@+id/player2Score"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/player_score_margin_top"
+                android:gravity="center"
+                android:maxLines="1"
+                android:text="@string/score_format"
+                android:textColor="@color/player2_primary"
+                android:textSize="@dimen/player_score_text_size"
+                android:textStyle="bold"
+                app:autoSizeMaxTextSize="@dimen/player_score_text_size"
+                app:autoSizeMinTextSize="28sp"
+                app:autoSizeTextType="uniform"
+                tools:text="3" />
+
+            <LinearLayout
+                android:id="@+id/player2BallsContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/balls_margin_top"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/player2Ball1"
+                        android:layout_width="@dimen/ball_size"
+                        android:layout_height="@dimen/ball_size"
+                        android:layout_margin="@dimen/ball_margin"
+                        android:src="@drawable/ball_gray" />
+
+                    <ImageView
+                        android:id="@+id/player2Ball2"
+                        android:layout_width="@dimen/ball_size"
+                        android:layout_height="@dimen/ball_size"
+                        android:layout_margin="@dimen/ball_margin"
+                        android:src="@drawable/ball_gray" />
+
+                    <ImageView
+                        android:id="@+id/player2Ball3"
+                        android:layout_width="@dimen/ball_size"
+                        android:layout_height="@dimen/ball_size"
+                        android:layout_margin="@dimen/ball_margin"
+                        android:src="@drawable/ball_gray" />
+
+                    <ImageView
+                        android:id="@+id/player2Ball4"
+                        android:layout_width="@dimen/ball_size"
+                        android:layout_height="@dimen/ball_size"
+                        android:layout_margin="@dimen/ball_margin"
+                        android:src="@drawable/ball_gray" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/balls_row_gap"
+                    android:orientation="horizontal"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/player2Ball5"
+                        android:layout_width="@dimen/ball_size"
+                        android:layout_height="@dimen/ball_size"
+                        android:layout_margin="@dimen/ball_margin"
+                        android:src="@drawable/ball_gray" />
+
+                    <ImageView
+                        android:id="@+id/player2Ball6"
+                        android:layout_width="@dimen/ball_size"
+                        android:layout_height="@dimen/ball_size"
+                        android:layout_margin="@dimen/ball_margin"
+                        android:src="@drawable/ball_gray" />
+
+                    <ImageView
+                        android:id="@+id/player2Ball7"
+                        android:layout_width="@dimen/ball_size"
+                        android:layout_height="@dimen/ball_size"
+                        android:layout_margin="@dimen/ball_margin"
+                        android:src="@drawable/ball_gray" />
+
+                    <ImageView
+                        android:id="@+id/player2Ball8"
+                        android:layout_width="@dimen/ball_size"
+                        android:layout_height="@dimen/ball_size"
+                        android:layout_margin="@dimen/ball_margin"
+                        android:src="@drawable/ball_gray" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/buttons_margin_top"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/player2AddBall"
+                    style="@style/ButtonAdd"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="6dp"
+                    android:layout_weight="1"
+                    android:maxLines="1"
+                    android:textSize="@dimen/button_text_size"
+                    android:minHeight="@dimen/button_min_height"
+                    app:autoSizeMaxTextSize="@dimen/button_text_size"
+                    app:autoSizeMinTextSize="16sp"
+                    app:autoSizeTextType="uniform"
+                    android:text="@string/add_ball" />
+
+                <Button
+                    android:id="@+id/player2RemoveBall"
+                    style="@style/ButtonRemove"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    android:maxLines="1"
+                    android:textSize="@dimen/button_text_size"
+                    android:minHeight="@dimen/button_min_height"
+                    app:autoSizeMaxTextSize="@dimen/button_text_size"
+                    app:autoSizeMinTextSize="16sp"
+                    app:autoSizeTextType="uniform"
+                    android:text="@string/remove_ball" />
+            </LinearLayout>
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
